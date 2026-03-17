@@ -40,6 +40,28 @@ Recommended categories:
 - style
 - operations
 
+## PinchBench Before/After
+
+For real task-completion comparison, read `references/pinchbench.md`.
+
+Recommended small suite file:
+
+```text
+references/pinchbench-small-suite.json
+```
+
+Before/after helper:
+
+```bash
+python3 scripts/run_pinchbench_before_after.py \
+  --pinchbench-dir /path/to/pinchbench-skill \
+  --before-home /path/to/before-home \
+  --after-home /path/to/after-home \
+  --model <provider/model> \
+  --suite-file references/pinchbench-small-suite.json \
+  --output-dir pinchbench-results
+```
+
 Stop when:
 - core safety files are already lean
 - remaining prompt cost is mostly tools/schema

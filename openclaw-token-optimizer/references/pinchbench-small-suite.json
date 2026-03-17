@@ -1,0 +1,24 @@
+{
+  "name": "token-optimizer-small-suite",
+  "description": "Small automated PinchBench suite for checking whether OpenClaw token optimization changed core task performance.",
+  "suite": "task_08_memory,task_09_files,task_21_openclaw_comprehension",
+  "tasks": [
+    {
+      "id": "task_08_memory",
+      "why": "Checks simple context retrieval after prompt and workspace trimming."
+    },
+    {
+      "id": "task_09_files",
+      "why": "Checks basic file-creation ability and tool flow remain intact."
+    },
+    {
+      "id": "task_21_openclaw_comprehension",
+      "why": "Checks longer document reading and OpenClaw-specific comprehension."
+    }
+  ],
+  "notes": [
+    "This suite is intentionally small and automated-only.",
+    "Use it to detect regressions quickly before running larger or judge-based suites.",
+    "Pair it with measure_prompt_cost.py and run_regression_pack.py for a fuller before/after picture."
+  ]
+}
